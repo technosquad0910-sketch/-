@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PLAYZONE — Free Browser Games</title>
+  <meta name="description" content="PLAYZONE: ten original browser games. Racing, action, sports, puzzle and adventure.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/games.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <a class="logo" href="#/">
+      <img src="assets/icons/logo.svg" alt="" width="34" height="34">
+      <span>PLAY<b>ZONE</b></span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/all" data-nav="all">All Games</a>
+      <a href="#/category/racing" data-nav="racing">Racing</a>
+      <a href="#/category/action" data-nav="action">Action</a>
+      <a href="#/favorites" data-nav="favorites">Favorites</a>
+    </nav>
+    <div class="search">
+      <span aria-hidden="true">⌕</span>
+      <input id="searchInput" type="search" placeholder="Search games…" autocomplete="off" aria-label="Search games">
+    </div>
+    <button class="icon-btn" id="globalSound" aria-label="Toggle sound" title="Sound on/off">🔊</button>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <nav aria-label="Categories">
+      <a href="#/" data-nav="home"><i>🏠</i>Home</a>
+      <a href="#/all" data-nav="all"><i>🎮</i>All Games</a>
+      <a href="#/category/racing" data-nav="racing"><i>🏎️</i>Racing</a>
+      <a href="#/category/action" data-nav="action"><i>💥</i>Action</a>
+      <a href="#/category/sports" data-nav="sports"><i>🏀</i>Sports</a>
+      <a href="#/category/puzzle" data-nav="puzzle"><i>🧩</i>Puzzle</a>
+      <a href="#/category/adventure" data-nav="adventure"><i>🗺️</i>Adventure</a>
+      <a href="#/favorites" data-nav="favorites"><i>♥</i>Favorites <em id="favCount">0</em></a>
+    </nav>
+    <p class="side-note">No sign-up. Your scores and favorites are saved in this browser.</p>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main id="view" tabindex="-1"></main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/games/traffic-racer.js"></script>
+  <script src="js/games/zombie-survival.js"></script>
+  <script src="js/games/basketball.js"></script>
+  <script src="js/games/block-puzzle.js"></script>
+  <script src="js/games/snake.js"></script>
+  <script src="js/games/penalty.js"></script>
+  <script src="js/games/drift.js"></script>
+  <script src="js/games/tower-defense.js"></script>
+  <script src="js/games/red-ball.js"></script>
+  <script src="js/games/space-shooter.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
